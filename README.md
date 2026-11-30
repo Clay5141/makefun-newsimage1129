@@ -36,3 +36,5 @@ node main.ts
 
 This writes `entry.png` to `/output/entry.png`
 (or `$MAKEFUN_OUTPUT_DIR/entry.png` when that is set).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ahtj9qgx&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
